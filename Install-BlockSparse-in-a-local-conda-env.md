@@ -2,6 +2,7 @@
 ## Instructions
 
 ```
+module load python
 conda create --name projenv
 source activate projenv
 conda install pip
