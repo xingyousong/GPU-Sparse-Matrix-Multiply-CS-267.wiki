@@ -21,6 +21,7 @@ A demo of expected output here:
 
 
 ```
+manar@cori07:~> module load python
 manar@cori07:~> conda create --name projenv
 Solving environment: done
 
