@@ -1,6 +1,18 @@
 
 ## Instructions
 
+
+#### Already installed Blocksparse?
+Try:
+```
+module load python
+source activate projenv
+```
+
+
+
+### To install BlockSparse for the first time:
+
 ```
 module load python
 conda create --name projenv
