@@ -4,9 +4,8 @@
 
 ## CSR x Dense Matrix
 
-Outdated
+See notebook.
 
 ## CSR x Dense Vector
 
-outdated
-
+See notebook.
