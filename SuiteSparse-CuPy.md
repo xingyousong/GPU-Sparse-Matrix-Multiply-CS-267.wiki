@@ -5,3 +5,9 @@
 ## CSR x Dense Matrix
 
 ![](http://i66.tinypic.com/2nuojyt.png)
+
+
+## CSR x Dense Vector
+
+![](http://i64.tinypic.com/2q223ad.png)
+
